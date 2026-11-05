@@ -12,11 +12,11 @@ Previously, I worked at the **Flatiron Institute in New York** and **IDRIS/CNRS 
 
 ### Technical Stack
 
-**Languages:** Python, TypeScript, JavaScript, C/C++
+**Languages:** Python, TypeScript, C/C++, Cuda
 
-**AI & ML:** PyTorch, Transformers, LLMs, RAG, Reinforcement Learning
+**AI & ML:** PyTorch, Transformers, LLMs, RAG, Reinforcement Learning, distributed training and inference
 
-**Backend & Infrastructure:** FastAPI, Docker, Kubernetes, Linux, Git
+**Backend & Infrastructure:** FastAPI, Docker, Kubernetes, Linux, Git, Slurm
 
 ### Connect
 
