@@ -7,6 +7,7 @@ Previously, I worked at the **Flatiron Institute in New York** and **IDRIS/CNRS 
 ### Featured Projects
 
 - **[Scientific AI Inference Platform](https://github.com/victrolles/polymathic-inference-server)** — A modular platform for deploying scientific machine learning models with FastAPI, React, and Kubernetes.
+- **[Surrogate Demo](https://github.com/victrolles/surrogate-demo)** — An interactive web app for comparing damped pendulum simulations with PyTorch surrogate predictions in real time, built with React and FastAPI. [Try it live](https://surrogate-demo.victorgoudal.fr).
 - **[RLDemo](https://github.com/victrolles/RLDemo)** — An interactive web application for live reinforcement learning inference and neural network visualization. [Try it live](https://rl-demo.victorgoudal.fr).
 - **[Full-Stack LLM Chatbot](https://github.com/victrolles/ChatBot)** — A chatbot application integrating a React interface, Python backend, and language models.
 
